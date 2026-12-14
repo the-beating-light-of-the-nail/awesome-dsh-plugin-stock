@@ -36,6 +36,7 @@ DeepSeek Harness 是 DeepSeek 开源的 agent harness，一切皆插件，社区
 - [omdsh-dev/dsh-fun-ticker](https://github.com/omdsh-dev/dsh-fun-ticker) - 行情跑马灯插件：会话底部常驻横向跑马灯，加密/汇率/A股/指数/港美股任意组合，免 key 数据源。★4 · Binance/CoinGecko/东方财富/新浪/Frankfurter
 - [Hermit503/dsh-trading-terminal](https://github.com/Hermit503/dsh-trading-terminal) - A股+国内期货盯盘终端：自选/涨跌幅榜/涨跌停池/热搜/板块排行/31 个期货主力合约 K 线 + AI 基本面技术面分析。纯看盘无实盘下单。★1 · 腾讯/新浪/东方财富 · MIT
 - [helibeiqi/dsh-quant-data-mcp](https://github.com/helibeiqi/dsh-quant-data-mcp) - A股数据 MCP：零依赖 stdio server 模板 + 开箱示例，日线 OHLCV/实时快照/财务指标/北向资金/板块 6 个工具。★0 · 东方财富/腾讯 · MIT
+- [NoCandles/dsh-stock-bar](https://github.com/NoCandles/dsh-stock-bar) - 钉在 DSH 窗口顶部的常驻行情条（可折叠成标题栏胶囊，与其它顶栏插件自动排队），也能作为右侧栏「股票」页打开：自选与持仓（按币种分开的盈亏）、K 线与分时图（MA/成交量/十字光标）、五档盘口、交易流水与已实现盈亏、价格预警、流式 AI 复盘，以及完全隔离的模拟盘账户（规则或 AI 自动交易）与只出计划不下单的四层量化（因子排序/目标权重/风控闸门/回测）。不执行任何实盘下单。★2 · 东方财富/腾讯 · MIT
 
 ## 🎨 交易终端与看盘皮肤
 
